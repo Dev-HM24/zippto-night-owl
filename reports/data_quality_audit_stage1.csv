@@ -1,0 +1,11 @@
+metric,value
+Raw order rows,340249
+Exact duplicates,1133
+Rows after exact deduplication,339116
+City names corrected,81757
+UTC rows after exact deduplication,102044
+UTC rows in original raw dataset,102224
+Invalid timestamps,0
+Test rows excluded,911
+Rows with repeated order IDs,5116
+Negative GMV rows,10086

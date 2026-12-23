@@ -1,0 +1,19 @@
+metric,value
+Raw rows,340249
+Raw UTC rows,102224
+Raw test rows,917
+Exact duplicates removed,1133
+City names corrected,102281
+Invalid timestamps,0
+Cross-system duplicates removed,2569
+Total duplicates removed,3702
+Remaining conflicting order IDs,0
+Unique test orders removed,900
+Clean delivered orders,316981
+Clean refund rows,10005
+Clean cancelled orders,8661
+Matched refunds,10005
+Unmatched refunds,0
+Negative net GMV orders,0
+Final clean transaction rows,335647
+Unique cities,4

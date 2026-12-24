@@ -659,7 +659,11 @@ weekly_lift["complete_week"] = (
 
 print("\nWEEKLY NOVELTY EFFECT")
 print(
-    weekly_lift.round(6).to_string(index=False)
+   weekly_lift.round({
+    "control": 6,
+    "free_delivery": 6,
+    "lift_pct": 6
+}).to_string(index=False)
 )
 
 # 14. Incremental experiment economics

@@ -6,3 +6,8 @@ __pycache__/
 data/raw/
 data/cleaned/
 .streamlit/secrets.toml
+
+# Private dashboard data
+dashboard_data/dashboard_orders.csv.gz
+app_backup.py
+analysis/prepare_dashboard_backup.py

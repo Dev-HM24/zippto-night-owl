@@ -56,7 +56,7 @@ SELECT
 FROM economics
 GROUP BY hour_band
 ORDER BY hour_band;"
-6,What is the contribution margin per order for night and day orders?,"[{""hour_band"":""Day"",""total_orders"":144383,""total_contribution_margin"":13699481.5500000007,""margin_per_order"":94.88},{""hour_band"":""Night"",""total_orders"":29343,""total_contribution_margin"":-751693.05,""margin_per_order"":-25.62}]","-- Contribution margin per order
+6,What is the contribution margin per order for night and day orders?,"[{""hour_band"":""Day"",""total_orders"":144383,""total_contribution_margin"":13699481.5500000007,""margin_per_order"":94.88},{""hour_band"":""Night"",""total_orders"":29343,""total_contribution_margin"":-714893.05,""margin_per_order"":-24.36}]","-- Contribution margin per order
 -- Includes zero-order store-night costs
 
 WITH order_margin AS (
@@ -98,7 +98,7 @@ SELECT
 FROM order_margin
 CROSS JOIN zero_cost
 ORDER BY hour_band;"
-7,Which city has the most negative contribution margin per night order?,"[{""city"":""Hyderabad"",""night_orders"":5061,""total_contribution_margin"":-285900.42,""margin_per_order"":-56.49}]","-- City with the worst night margin per order
+7,Which city has the most negative contribution margin per night order?,"[{""city"":""Hyderabad"",""night_orders"":5061,""total_contribution_margin"":-276700.42,""margin_per_order"":-54.67}]","-- City with the worst night margin per order
 
 WITH city_margin AS (
     SELECT

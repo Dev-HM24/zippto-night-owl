@@ -140,7 +140,7 @@ ORDER BY hour_band;
 | hour_band | total_orders | total_contribution_margin | margin_per_order |
 | --- | --- | --- | --- |
 | Day | 144383 | 13699481.55 | 94.88 |
-| Night | 29343 | -751693.05 | -25.62 |
+| Night | 29343 | -714893.05 | -24.36 |
 
 ### SQL Query
 
@@ -195,7 +195,7 @@ ORDER BY hour_band;
 
 | city | night_orders | total_contribution_margin | margin_per_order |
 | --- | --- | --- | --- |
-| Hyderabad | 5061 | -285900.42 | -56.49 |
+| Hyderabad | 5061 | -276700.42 | -54.67 |
 
 ### SQL Query
 

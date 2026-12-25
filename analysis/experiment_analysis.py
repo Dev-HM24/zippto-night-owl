@@ -716,7 +716,7 @@ assert np.isclose(
 
 assert np.isclose(
     summary["total_margin"].sum(),
-    -751693.05,
+    -714893.05,
     atol=0.1
 )
 

@@ -113,11 +113,11 @@ print("Night-enabled stores:", len(night_stores))
 
 # 7. Generate complete store-night calendar
 
-end_date = (
-    transactions["created_at_ist"]
-    .max()
-    .normalize()
-)
+# End of the 16-week observation period.
+# Refunds recorded after this date must not
+# extend the store operating cost calendar.
+
+end_date = pd.Timestamp("2026-11-22")
 
 dates = pd.DataFrame({
     "order_date": pd.date_range(
